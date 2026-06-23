@@ -16,7 +16,7 @@ Com isso, as empresas poderão tomar decisões mais assertivas quanto à abertur
 - Construção dos painéis de BI com os indicadores;
 - Relacionamento entre os indicadores e às questões de negócio.
 
-## Acesso Dashbord
+## Acesso Dashboard
 
 [Dashboard - Aconchego Imobiliária](https://app.powerbi.com/view?r=eyJrIjoiZTFhNjE0ZWYtNThiYy00MWMxLWI0MzMtMGUxZDI5NTNhNGJkIiwidCI6ImY0M2ZjNzJlLWQ2N2EtNDlkOC04ZjUwLWYwZDBiYjNjMmMxYyJ9)
 
@@ -27,8 +27,8 @@ Projeto desenvolvido no contexto da disciplina de Inteligência de Negócio do C
 
 ## Fontes dos Dados
 Instituto Brasileiro de Geografia e Estatística (IBGE): <br>
-    - Censo Demográfico (2010 e 2022) <br>
-    - PIB (2010 a 2023) <br>
-    - Dados do Cadastro Central de Empresas - CEMPRE (2023) <br>
-instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP): <br>
-    - Censo Escolar (2025)
+- Censo Demográfico (2010 e 2022) <br>
+ - PIB (2010 a 2023) <br>
+- Dados do Cadastro Central de Empresas - CEMPRE (2023) <br>
+Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP): <br>
+- Censo Escolar (2025)
