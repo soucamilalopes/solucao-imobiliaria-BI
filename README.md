@@ -23,8 +23,12 @@ Com isso, as empresas poderão tomar decisões mais assertivas quanto à abertur
 
 ## Sobre o projeto
 
-Projeto desenvolvido no contexto da disciplina de Inteligência de negócio em março de 2026.
+Projeto desenvolvido no contexto da disciplina de Inteligência de Negócio do Curso Superior de Tecnologia em Banco de Dados com ênfase em Data Analytics da PUCRS, em março de 2026.
 
 ## Fontes dos Dados
-Instituto Brasileiro de Geografia e Estatística (IBGE) <br>
-Censo Escolar
+Instituto Brasileiro de Geografia e Estatística (IBGE): <br>
+    - Censo Demográfico (2010 e 2022) <br>
+    - PIB (2010 a 2023) <br>
+    - Dados do Cadastro Central de Empresas - CEMPRE (2023) <br>
+instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP): <br>
+    - Censo Escolar (2025)
