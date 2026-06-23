@@ -30,5 +30,6 @@ Instituto Brasileiro de Geografia e Estatística (IBGE): <br>
 - Censo Demográfico (2010 e 2022) <br>
  - PIB (2010 a 2023) <br>
 - Dados do Cadastro Central de Empresas - CEMPRE (2023) <br>
+
 Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira (INEP): <br>
 - Censo Escolar (2025)
